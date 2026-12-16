@@ -1,0 +1,26 @@
+# Virtual environment: large, machine-specific, rebuilt with `pip install -r requirements.txt`
+venv/
+.venv/
+
+# Model weights: hundreds of MB, downloaded automatically from the Hugging Face Hub
+*.pth
+*.pt
+*.safetensors
+*.bin
+
+# Python cache files, created automatically when code runs
+__pycache__/
+*.pyc
+
+# Local backup of the original results (not part of the project)
+outputs_original_backup/
+
+# Claude Code local settings and personal working notes
+.claude/
+CLAUDE.md
+
+# Editor / OS clutter
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
