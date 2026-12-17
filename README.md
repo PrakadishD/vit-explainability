@@ -1,6 +1,6 @@
 # Which image regions drive a Vision Transformer's prediction?
 
-**Author:** Prakadish
+**Author:** Prakadish D · Sathyabama Institute of Science and Technology
 
 Three class-relevance methods for a pretrained ViT, **implemented from scratch in PyTorch** (no Grad-CAM or interpretability library), plus a validation suite that measures whether the heatmaps are faithful.
 
